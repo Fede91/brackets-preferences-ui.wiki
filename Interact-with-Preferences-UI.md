@@ -16,15 +16,15 @@ Create "preferences.json" file in the root of your plugin:
 
 First of all, in your preferences file, you must specify your plugin key with the following code:
 
-`{`
-`    "extensionKey": {`
-`        "label": "Extension name",`
-`        "description": "Preferences file template",`
-`        "type": "object",`
-`        "initial": {},`
-`        "keys": {}`
-`    }`
-`}`
+``{
+    "extensionKey": {
+        "label": "Extension name",
+        "description": "Preferences file template",
+        "type": "object",
+        "initial": {},
+        "keys": {}
+    }
+}``
 
 Later, inside the object "keys" must indicate the list of your preferences. These will be 'key-value' objects: the key is the unique identifier of your preference and the value will be an object representing the nature of value.
 
