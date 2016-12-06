@@ -8,4 +8,4 @@ Add the variables of its plugins in the preferences panel is extremely simple. F
 
 ### First step: creation of files preferences.json
 Create "preferences.json" file in the root of your plugin:
-![](federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.create-file.png)
+![](http://federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.create-file.png)
