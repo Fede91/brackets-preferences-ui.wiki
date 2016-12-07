@@ -7,5 +7,5 @@ If you are using custom preferences in your extensions, you can interact with th
  
 ## FAQ
 
-### 1. The preferences of my extensions are not displayed in the panel. What should I do?
-If your plugin is not recorded in the preferences panel, be sure to create the file in the correct position (check the [step 1 of Wiki](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#first-step-creation-of-files-preferencesjson)) and that the file is in valid JSON format (you can use this online tool [jsonlint.com](http://jsonlint.com))
+### 1. The preferences of my extensions don’t appear in the panel. What should I do?
+If your plugin is not registered in the preferences panel, make sure you have created the file in the correct position (check the [step 1 of Wiki](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#first-step-creation-of-files-preferencesjson)) and that the file is in a valid JSON format (you can use this online tool [jsonlint.com](http://jsonlint.com))
