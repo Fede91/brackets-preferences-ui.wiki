@@ -27,6 +27,13 @@ First of all, in your preferences file, you must specify your plugin key with th
     }
 }
 ``
+----
+``
+    {
+        row 2
+    }
+``
+
 
 Later, inside the object "keys" must indicate the list of your preferences. These will be 'key-value' objects: the key is the unique identifier of your preference and the value will be an object representing the nature of value.
 
