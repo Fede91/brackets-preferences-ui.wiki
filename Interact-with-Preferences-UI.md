@@ -1,16 +1,16 @@
-> This guide is intended for Adobe Brackets's extensions developers
+> This guide is for developers of Adobe Brackets’s extensions
 
-Since the release 2.0.0 of the plugin Brackets PreferencesUI was introduced the integration capabilities of external plugins preferences directly in the edit form of the Adobe Brackets preferences.
+With the 2.0.0 release of Adobe Brackets’s plugin PreferencesUI, it is introduced the functionality of integration of external plugin’s preferences directly in the edit form of Adobe Brakets’s preferences.
 
-## How to add own preferences in PreferencesUI
+## How to add preferences in PreferencesUI
 
-Add the variables of its plugins in the preferences panel is extremely simple. Follow this simple steps.
+To add your own plug-in variables in the preference panel is extremely simple. Follow these simple steps.
 
 ### First step: creation of files preferences.json
 
 Create "preferences.json" file in the root of your plugin:
 
-![](http://federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.create-file.png)
+![Create file](http://federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.create-file.png)
 
 ### Second step: the structure of preferences file
 
@@ -43,3 +43,189 @@ Template of 'key-value' object:
 
 #### String preference
 
+To add a preference representing a string value, you create an object by specifying the "string" type:
+
+```
+...
+"keys": {
+    "extensionKey.pref-text-key" : {
+        "label": "Simple label",
+        "description": "A simple text input",
+        "type": "string",
+        "initial": ""
+    }
+}
+...
+```
+
+Result:
+
+![String type](http://federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.pref-type-text.png)
+
+
+#### Numberic preference
+
+To add a preference representing a numeric value, you create an object by specifying the "number" type:
+
+```
+...
+"keys": {
+    "extensionKey.pref-numeric-key" : {
+        "label": "Simple label",
+        "description": "A simple numeric input",
+        "type": "number",
+        "initial": ""
+    }
+}
+...
+```
+
+Result:
+
+![Numeric type](http://federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.pref-type-number.png)
+
+
+
+#### Boolean preference
+
+To add a preference representing a boolean value, you create an object by specifying the "boolean" type:
+
+```
+...
+"keys": {
+    "extensionKey.pref-boolean-key" : {
+        "label": "Simple label",
+        "description": "A simple boolean input",
+        "type": "boolean",
+         "initial": "true"
+    }
+}
+...
+```
+
+Result:
+
+![Numeric type](http://federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.pref-type-bool.png)
+
+### Extra types
+
+#### Array preference
+
+To add an input that accepts an array, you create an object by specifying the type "array":
+
+```
+...
+"keys": {
+    "extensionKey.pref-array-key" : {
+        "label": "Simple label",
+        "description": "A simple array input",
+        "type": "array",
+        "initial": "['1', '2']"
+	}
+}
+...
+```
+
+Result:
+
+![Array type](http://federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.pref-type-array.png)
+
+
+#### "Radio" preference
+
+To add a radio input is sufficient to create an object by specifying the type "radio"
+
+```
+...
+"keys": {
+    "extensionKey.pref-array-key" : {
+        "label": "Simple label",
+        "description": "A simple radio input",
+        "type": "radio",
+        "initial":[
+            {
+                "label": "First",
+                "value": "first",
+                "isDefault": true
+            },
+            {
+                "label": "Second",
+                "value": "second",
+                "isDefault": false
+            }
+        ]
+    }
+}
+...
+```
+
+Result:
+
+![Radio type](http://federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.pref-type-radio.png)
+
+
+#### "Object" preference
+
+To add an object input is sufficient to create an object by specifying the type "object":
+
+```
+...
+"keys": {
+    "extensionKey.pref-array-key" : {
+        "label": "Simple label",
+	"description": "A simple object input",
+	"type": "object",
+	"initial": "{ 'key1': 'value1', 'key2': 2}"
+    }
+}
+...
+```
+
+Result:
+
+![Object type](http://federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.pref-type-obj.png)
+
+
+## Example of complete custom preferences file
+
+```
+{ 
+    "pluginKey": {
+        "label": "Template",
+        "description": "Example of plugin preferences",
+        "type": "object",
+	"initial": {},
+        "keys": {
+            "pluginKey.simple-text" : {
+                "label": "Simple text",
+                "description": "A simple text input",
+                "type": "string",
+                "initial": ""
+            },
+            "pluginKey.simple-boolean" : {
+                "label": "Simple boolean",
+                "description": "A simple boolean input",
+                "type": "boolean",
+                "initial": true
+            },
+            "pluginKey.simple-radio" : {
+                "label": "Simple Radio",
+                "description" : "A simple radio input",
+                "type" : "radio",
+                "initial":[
+                    { "label": "First", "value": "fist", "isDefault": true },
+                    { "label": "Second", "value": "second", "isDefault": false }
+                ]
+            },
+            "pluginKey.simple-number": {
+                "label": "Simple Number",
+                "description" : "A simple number input",
+                "initial": "",
+                "type" : "number"
+            }
+        }
+    }
+}
+```
+
+![Complete file](http://federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.pref-template.png)
