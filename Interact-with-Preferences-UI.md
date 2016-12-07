@@ -30,11 +30,13 @@ First of all, in your preferences file, you must specify your plugin key with th
 
 Later, inside the object "keys" must indicate the list of your preferences. These will be 'key-value' objects: the key is the unique identifier of your preference and the value will be an object representing the nature of value.
 
-Frame of 'key-value' object:
+Template of 'key-value' object:
 
-`"plugin-pref-key" : {`
-`    "label” : "UI label",`
-`    "description" : "Una piccola descrizione del valore",`
-`    "type" : "Tipo del valore",`
-`    "initial" : "Valore iniziale di default"`
-`}`
+```
+"plugin-preference-key" : {
+    "label” : "UI label",
+    "description" : "A short description",
+    "type" : "Value type",
+    "initial" : "Default value"
+}
+```
