@@ -42,14 +42,14 @@ Template of 'key-value' object:
 ```
 
 The types supported are:
-- [String](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#string-preference);
-- [Number](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#numberic-preference);
-- [Boolean](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#boolean-preference).
+- [String](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#string-preference)
+- [Number](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#numberic-preference)
+- [Boolean](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#boolean-preference)
 
 Extra types:
-- [Array](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#array-preference);
-- [Radio](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#radio-preference);
-- [Object](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#object-preference).
+- [Array](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#array-preference)
+- [Radio](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#radio-preference)
+- [Object](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#object-preference)
 
 #### String preference
 
