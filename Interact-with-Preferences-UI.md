@@ -14,7 +14,7 @@ Create "preferences.json" file in the root of your plugin:
 
 ### Second step: the structure of preferences file
 
-First of all, in your preferences file, you must specify your plugin key with the following code:
+First of all, in your preferences file, you need to specify the key of your plug-in with the following code:
 
 ```
 {
@@ -28,7 +28,7 @@ First of all, in your preferences file, you must specify your plugin key with th
 }
 ```
 
-Next, inside the object "keys" must indicate the list of your preferences. These will be 'key-value' objects: the key is the unique identifier of your preference and the value will be an object representing the nature of value.
+Afterwards, in the object “keys” you need to indicate the list of preferences. These ones will be key-value objects: the key will be the unique identification of your preference and the value will be an object that represents the typology of the preference.
 
 Template of 'key-value' object:
 
@@ -51,9 +51,10 @@ Extra types:
 - [Radio](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#radio-preference)
 - [Object](https://github.com/Fede91/brackets-preferences-ui/wiki/Interact-with-Preferences-UI#object-preference)
 
+
 #### String preference
 
-To add a preference representing a string value, you create an object by specifying the "string" type:
+To add a preference representing a string value, you need to create an object specifying the type "string":
 
 ```
 ...
@@ -75,7 +76,7 @@ Result:
 
 #### Numberic preference
 
-To add a preference representing a numeric value, you create an object by specifying the "number" type:
+To add a preference representing a numeric value, you need to create an object specifying the type "number":
 
 ```
 ...
@@ -95,10 +96,9 @@ Result:
 ![Numeric type](http://federicobagato.it/github/brackets-preferences-ui/prefUI-wiki-ext-pref-plugins.pref-type-number.png)
 
 
-
 #### Boolean preference
 
-To add a preference representing a boolean value, you create an object by specifying the "boolean" type:
+To add a preference representing a boolean value, you need to create an object specifying the type "boolean":
 
 ```
 ...
@@ -121,7 +121,7 @@ Result:
 
 #### Array preference
 
-To add an input that accepts an array, you create an object by specifying the type "array":
+To add an input that accepts an array, you need to create an object specifying the type "array":
 
 ```
 ...
@@ -143,7 +143,7 @@ Result:
 
 #### "Radio" preference
 
-To add a radio input is sufficient to create an object by specifying the type "radio"
+To add a preference whose value must be within a limited domain, you can use the type "radio":
 
 ```
 ...
@@ -176,7 +176,7 @@ Result:
 
 #### "Object" preference
 
-To add an object input is sufficient to create an object by specifying the type "object":
+To add a preference representing a object value, you need to create an object specifying the type "object":
 
 ```
 ...
